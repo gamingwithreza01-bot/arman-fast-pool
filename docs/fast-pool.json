@@ -1,0 +1,1841 @@
+{
+  "app": "ArMan VPN",
+  "version": 1,
+  "updatedAt": "2026-12-15T20:44:38.488Z",
+  "total": 180,
+  "countries": 30,
+  "byCountry": {
+    "US": 91,
+    "CA": 3,
+    "MX": 2,
+    "GB": 2,
+    "DE": 10,
+    "NL": 4,
+    "JP": 7,
+    "FR": 4,
+    "RU": 8,
+    "FI": 5,
+    "RS": 1,
+    "KR": 3,
+    "MD": 1,
+    "HK": 6,
+    "TW": 1,
+    "VN": 1,
+    "CN": 3,
+    "IN": 5,
+    "PK": 1,
+    "CM": 7,
+    "TH": 2,
+    "ID": 3,
+    "CO": 2,
+    "UA": 1,
+    "PS": 1,
+    "TR": 1,
+    "PE": 1,
+    "BD": 2,
+    "PH": 1,
+    "KH": 1
+  },
+  "proxies": [
+    {
+      "ip": "72.131.213.139",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Austin",
+      "latency": 35,
+      "uptime": 31.9412567691223,
+      "verified": true
+    },
+    {
+      "ip": "47.85.161.37",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "US",
+      "city": "Charlottesville",
+      "latency": 56,
+      "uptime": 99.67640913849598,
+      "verified": true
+    },
+    {
+      "ip": "47.89.184.18",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "US",
+      "city": "Charlottesville",
+      "latency": 57,
+      "uptime": 85.60095794042807,
+      "verified": true
+    },
+    {
+      "ip": "151.145.63.243",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "CA",
+      "city": "Montreal",
+      "latency": 71,
+      "uptime": 37.00339038069647,
+      "verified": true
+    },
+    {
+      "ip": "70.38.101.182",
+      "port": 40000,
+      "scheme": "socks5",
+      "cc": "CA",
+      "city": "Montreal",
+      "latency": 73,
+      "uptime": 57.24098836239955,
+      "verified": true
+    },
+    {
+      "ip": "69.87.200.101",
+      "port": 20106,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 84,
+      "uptime": 49.57843752802942,
+      "verified": true
+    },
+    {
+      "ip": "144.168.125.135",
+      "port": 20100,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 88,
+      "uptime": 23.800564440263404,
+      "verified": true
+    },
+    {
+      "ip": "104.222.239.121",
+      "port": 20119,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 88,
+      "uptime": 23.022598870056495,
+      "verified": true
+    },
+    {
+      "ip": "144.168.125.135",
+      "port": 20147,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 89,
+      "uptime": 26.126126126126124,
+      "verified": true
+    },
+    {
+      "ip": "103.88.234.239",
+      "port": 40011,
+      "scheme": "socks5",
+      "cc": "MX",
+      "city": "Mexico City",
+      "latency": 99,
+      "uptime": 72.80777299326488,
+      "verified": true
+    },
+    {
+      "ip": "142.54.236.97",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 107,
+      "uptime": 52.53726158898573,
+      "verified": true
+    },
+    {
+      "ip": "104.37.135.145",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 107,
+      "uptime": 52.200585434611114,
+      "verified": true
+    },
+    {
+      "ip": "67.201.58.190",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Tulsa",
+      "latency": 108,
+      "uptime": 52.27048292558614,
+      "verified": true
+    },
+    {
+      "ip": "199.102.106.94",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 110,
+      "uptime": 52.46116961933171,
+      "verified": true
+    },
+    {
+      "ip": "142.54.228.193",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 110,
+      "uptime": 52.33806705956994,
+      "verified": true
+    },
+    {
+      "ip": "199.102.105.242",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 110,
+      "uptime": 52.276841775837546,
+      "verified": true
+    },
+    {
+      "ip": "67.201.39.14",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "El Segundo",
+      "latency": 111,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "206.220.175.2",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 111,
+      "uptime": 53.53779908834245,
+      "verified": true
+    },
+    {
+      "ip": "199.102.104.70",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 112,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "199.102.107.145",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 112,
+      "uptime": 52.517074136395124,
+      "verified": true
+    },
+    {
+      "ip": "157.151.224.59",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Ashburn",
+      "latency": 113,
+      "uptime": 36.68048862490194,
+      "verified": true
+    },
+    {
+      "ip": "67.201.33.10",
+      "port": 25283,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "El Segundo",
+      "latency": 122,
+      "uptime": 52.065696311630575,
+      "verified": true
+    },
+    {
+      "ip": "142.54.226.214",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 123,
+      "uptime": 52.288364336214286,
+      "verified": true
+    },
+    {
+      "ip": "142.54.232.6",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 124,
+      "uptime": 52.40083259934514,
+      "verified": true
+    },
+    {
+      "ip": "68.71.243.14",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 124,
+      "uptime": 52.35955948010715,
+      "verified": true
+    },
+    {
+      "ip": "72.37.216.68",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Beverly Hills",
+      "latency": 124,
+      "uptime": 52.10380428232837,
+      "verified": true
+    },
+    {
+      "ip": "68.71.247.130",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 129,
+      "uptime": 53.029305168909765,
+      "verified": true
+    },
+    {
+      "ip": "45.61.188.134",
+      "port": 44499,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Miami",
+      "latency": 134,
+      "uptime": 94.0005522961975,
+      "verified": true
+    },
+    {
+      "ip": "67.201.59.70",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "El Segundo",
+      "latency": 135,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "192.111.130.5",
+      "port": 17002,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 135,
+      "uptime": 55.958862453612824,
+      "verified": true
+    },
+    {
+      "ip": "192.111.139.163",
+      "port": 19404,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 136,
+      "uptime": 56.52367053986086,
+      "verified": true
+    },
+    {
+      "ip": "192.111.135.17",
+      "port": 18302,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 137,
+      "uptime": 56.53097681891695,
+      "verified": true
+    },
+    {
+      "ip": "74.119.144.60",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 138,
+      "uptime": 56.585776950309594,
+      "verified": true
+    },
+    {
+      "ip": "192.111.130.2",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 139,
+      "uptime": 56.864329623329965,
+      "verified": true
+    },
+    {
+      "ip": "192.111.137.34",
+      "port": 18765,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 141,
+      "uptime": 56.74373761738105,
+      "verified": true
+    },
+    {
+      "ip": "192.252.214.17",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 141,
+      "uptime": 56.60731683210256,
+      "verified": true
+    },
+    {
+      "ip": "198.8.94.170",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Seattle",
+      "latency": 148,
+      "uptime": 56.58753562311277,
+      "verified": true
+    },
+    {
+      "ip": "72.195.34.58",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Irvine",
+      "latency": 159,
+      "uptime": 64.0604627925963,
+      "verified": true
+    },
+    {
+      "ip": "70.166.65.160",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Roanoke",
+      "latency": 159,
+      "uptime": 64.04589677801201,
+      "verified": true
+    },
+    {
+      "ip": "72.195.34.35",
+      "port": 27360,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Irvine",
+      "latency": 159,
+      "uptime": 63.75614002362743,
+      "verified": true
+    },
+    {
+      "ip": "184.185.2.12",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 160,
+      "uptime": 99.62727023521663,
+      "verified": true
+    },
+    {
+      "ip": "184.178.172.28",
+      "port": 15294,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Roanoke",
+      "latency": 160,
+      "uptime": 74.4162589467512,
+      "verified": true
+    },
+    {
+      "ip": "184.181.217.220",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 160,
+      "uptime": 74.32176192058935,
+      "verified": true
+    },
+    {
+      "ip": "184.181.217.201",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 160,
+      "uptime": 73.88911401117963,
+      "verified": true
+    },
+    {
+      "ip": "184.181.178.33",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 160,
+      "uptime": 69.49749145724049,
+      "verified": true
+    },
+    {
+      "ip": "174.64.199.79",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 160,
+      "uptime": 64.16362437038906,
+      "verified": true
+    },
+    {
+      "ip": "72.195.114.169",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Irvine",
+      "latency": 161,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "184.178.172.14",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Roanoke",
+      "latency": 161,
+      "uptime": 74.5303779815725,
+      "verified": true
+    },
+    {
+      "ip": "184.181.217.210",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 161,
+      "uptime": 74.47857148618891,
+      "verified": true
+    },
+    {
+      "ip": "184.181.217.213",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 161,
+      "uptime": 74.38906890872097,
+      "verified": true
+    },
+    {
+      "ip": "174.77.111.198",
+      "port": 49547,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 161,
+      "uptime": 69.42178979212314,
+      "verified": true
+    },
+    {
+      "ip": "184.178.172.18",
+      "port": 15280,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Roanoke",
+      "latency": 163,
+      "uptime": 74.60339623857448,
+      "verified": true
+    },
+    {
+      "ip": "174.77.111.197",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 163,
+      "uptime": 69.48489091622353,
+      "verified": true
+    },
+    {
+      "ip": "70.166.167.55",
+      "port": 57745,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 163,
+      "uptime": 68.99373700118426,
+      "verified": true
+    },
+    {
+      "ip": "98.181.137.80",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Henderson",
+      "latency": 163,
+      "uptime": 64.25450648077022,
+      "verified": true
+    },
+    {
+      "ip": "174.75.211.193",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 163,
+      "uptime": 64.20032192203888,
+      "verified": true
+    },
+    {
+      "ip": "68.1.210.189",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "San Diego",
+      "latency": 163,
+      "uptime": 64.14859493971356,
+      "verified": true
+    },
+    {
+      "ip": "24.249.199.12",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "San Diego",
+      "latency": 163,
+      "uptime": 63.60580131529064,
+      "verified": true
+    },
+    {
+      "ip": "72.195.34.41",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Irvine",
+      "latency": 163,
+      "uptime": 63.51261152005716,
+      "verified": true
+    },
+    {
+      "ip": "98.170.57.231",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 164,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "98.170.57.249",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 164,
+      "uptime": 69.49803970875674,
+      "verified": true
+    },
+    {
+      "ip": "216.105.130.131",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pelzer",
+      "latency": 165,
+      "uptime": 98.96644060161665,
+      "verified": true
+    },
+    {
+      "ip": "192.252.209.158",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 165,
+      "uptime": 56.62040833565035,
+      "verified": true
+    },
+    {
+      "ip": "199.66.183.251",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Hampton",
+      "latency": 170,
+      "uptime": 99.54624447592786,
+      "verified": true
+    },
+    {
+      "ip": "216.105.143.146",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Simpsonville",
+      "latency": 170,
+      "uptime": 98.99608997217294,
+      "verified": true
+    },
+    {
+      "ip": "216.105.128.144",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 174,
+      "uptime": 94.78671710621902,
+      "verified": true
+    },
+    {
+      "ip": "192.252.214.20",
+      "port": 15864,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 175,
+      "uptime": 56.642429231261715,
+      "verified": true
+    },
+    {
+      "ip": "199.66.183.226",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Hampton",
+      "latency": 176,
+      "uptime": 99.58970693352394,
+      "verified": true
+    },
+    {
+      "ip": "199.66.182.243",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Hampton",
+      "latency": 184,
+      "uptime": 99.51718013936758,
+      "verified": true
+    },
+    {
+      "ip": "184.181.217.194",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 185,
+      "uptime": 74.54181661921899,
+      "verified": true
+    },
+    {
+      "ip": "199.66.182.232",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Hampton",
+      "latency": 186,
+      "uptime": 99.20141859801844,
+      "verified": true
+    },
+    {
+      "ip": "208.102.51.6",
+      "port": 58208,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Alexandria",
+      "latency": 205,
+      "uptime": 99.48974567299406,
+      "verified": true
+    },
+    {
+      "ip": "134.209.29.120",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "GB",
+      "city": "Slough",
+      "latency": 207,
+      "uptime": 49.99024707412224,
+      "verified": true
+    },
+    {
+      "ip": "216.68.128.121",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Cincinnati",
+      "latency": 208,
+      "uptime": 99.56489156073908,
+      "verified": true
+    },
+    {
+      "ip": "98.191.0.47",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Roanoke",
+      "latency": 208,
+      "uptime": 69.43116033224264,
+      "verified": true
+    },
+    {
+      "ip": "70.166.167.38",
+      "port": 57728,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 208,
+      "uptime": 69.41249131475334,
+      "verified": true
+    },
+    {
+      "ip": "98.188.47.132",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Pensacola",
+      "latency": 208,
+      "uptime": 69.39482926078993,
+      "verified": true
+    },
+    {
+      "ip": "72.49.49.11",
+      "port": 31034,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Fort Thomas",
+      "latency": 210,
+      "uptime": 99.5999509142226,
+      "verified": true
+    },
+    {
+      "ip": "69.61.200.104",
+      "port": 36181,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Cincinnati",
+      "latency": 212,
+      "uptime": 99.68688878976083,
+      "verified": true
+    },
+    {
+      "ip": "8.208.98.106",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "GB",
+      "city": "London",
+      "latency": 224,
+      "uptime": 99.67769926862526,
+      "verified": true
+    },
+    {
+      "ip": "161.35.70.249",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Frankfurt am Main",
+      "latency": 228,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "109.70.73.200",
+      "port": 1080,
+      "scheme": "http",
+      "cc": "NL",
+      "city": "Amsterdam",
+      "latency": 228,
+      "uptime": 26.48572765559195,
+      "verified": true
+    },
+    {
+      "ip": "109.70.73.200",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "NL",
+      "city": "Amsterdam",
+      "latency": 229,
+      "uptime": 46.24686287930641,
+      "verified": true
+    },
+    {
+      "ip": "95.211.198.233",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "NL",
+      "city": "Amsterdam",
+      "latency": 231,
+      "uptime": 94.99350905909579,
+      "verified": true
+    },
+    {
+      "ip": "47.91.65.23",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "DE",
+      "city": "Frankfurt am Main",
+      "latency": 233,
+      "uptime": 78.84866989741067,
+      "verified": true
+    },
+    {
+      "ip": "195.201.246.53",
+      "port": 1088,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Falkenstein",
+      "latency": 241,
+      "uptime": 21.419289225379963,
+      "verified": true
+    },
+    {
+      "ip": "47.245.165.201",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Frankfurt am Main",
+      "latency": 244,
+      "uptime": 90.64137136340418,
+      "verified": true
+    },
+    {
+      "ip": "195.201.246.53",
+      "port": 1096,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Falkenstein",
+      "latency": 247,
+      "uptime": 23.79973005977248,
+      "verified": true
+    },
+    {
+      "ip": "98.170.57.249",
+      "port": 4145,
+      "scheme": "socks4",
+      "cc": "US",
+      "city": "Atlanta",
+      "latency": 252,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "195.201.246.53",
+      "port": 1093,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Falkenstein",
+      "latency": 254,
+      "uptime": 22.485207100591715,
+      "verified": true
+    },
+    {
+      "ip": "91.107.179.68",
+      "port": 10809,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Frankfurt Am Main",
+      "latency": 255,
+      "uptime": 81.29411685541447,
+      "verified": true
+    },
+    {
+      "ip": "139.162.78.109",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 269,
+      "uptime": 49.967604690840766,
+      "verified": true
+    },
+    {
+      "ip": "109.199.107.68",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "FR",
+      "city": "Lauterbourg",
+      "latency": 272,
+      "uptime": 97.78869778869779,
+      "verified": true
+    },
+    {
+      "ip": "43.163.219.10",
+      "port": 20000,
+      "scheme": "socks5",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 273,
+      "uptime": 19.78312154844244,
+      "verified": true
+    },
+    {
+      "ip": "47.79.33.142",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 277,
+      "uptime": 56.192741075391325,
+      "verified": true
+    },
+    {
+      "ip": "152.69.202.88",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "JP",
+      "city": "Osaka",
+      "latency": 281,
+      "uptime": 57.76493382811731,
+      "verified": true
+    },
+    {
+      "ip": "158.180.35.21",
+      "port": 8888,
+      "scheme": "http",
+      "cc": "DE",
+      "city": "Frankfurt am Main",
+      "latency": 281,
+      "uptime": 88.03418803418803,
+      "verified": true
+    },
+    {
+      "ip": "62.152.37.189",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "RU",
+      "city": "St Petersburg",
+      "latency": 291,
+      "uptime": 24.66161882960615,
+      "verified": true
+    },
+    {
+      "ip": "95.216.8.124",
+      "port": 1082,
+      "scheme": "socks5",
+      "cc": "FI",
+      "city": "Helsinki",
+      "latency": 292,
+      "uptime": 34.928914800040914,
+      "verified": true
+    },
+    {
+      "ip": "65.21.252.66",
+      "port": 10802,
+      "scheme": "socks5",
+      "cc": "FI",
+      "city": "Helsinki",
+      "latency": 304,
+      "uptime": 74.66078031202234,
+      "verified": true
+    },
+    {
+      "ip": "65.21.252.66",
+      "port": 10814,
+      "scheme": "socks5",
+      "cc": "FI",
+      "city": "Helsinki",
+      "latency": 305,
+      "uptime": 68.78872419813096,
+      "verified": true
+    },
+    {
+      "ip": "8.209.255.13",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 305,
+      "uptime": 81.54254561191478,
+      "verified": true
+    },
+    {
+      "ip": "109.245.110.145",
+      "port": 4145,
+      "scheme": "socks4",
+      "cc": "RS",
+      "city": "Belgrade",
+      "latency": 308,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "65.21.252.66",
+      "port": 10813,
+      "scheme": "socks5",
+      "cc": "FI",
+      "city": "Helsinki",
+      "latency": 318,
+      "uptime": 75.98413182789136,
+      "verified": true
+    },
+    {
+      "ip": "121.169.46.116",
+      "port": 1090,
+      "scheme": "socks5",
+      "cc": "KR",
+      "city": "Suwon",
+      "latency": 319,
+      "uptime": 86.72216867867351,
+      "verified": true
+    },
+    {
+      "ip": "95.174.104.9",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "RU",
+      "city": "Taganrog",
+      "latency": 322,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "183.106.215.208",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "KR",
+      "city": "Yeongyang-gun",
+      "latency": 323,
+      "uptime": 92.39334738281028,
+      "verified": true
+    },
+    {
+      "ip": "8.213.151.128",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "KR",
+      "city": "Seoul",
+      "latency": 323,
+      "uptime": 94.10108943781471,
+      "verified": true
+    },
+    {
+      "ip": "5.181.158.54",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "MD",
+      "city": "Chisinau",
+      "latency": 327,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "45.94.21.125",
+      "port": 10809,
+      "scheme": "http",
+      "cc": "RU",
+      "city": "Tolyatti",
+      "latency": 344,
+      "uptime": 52.929921071513995,
+      "verified": true
+    },
+    {
+      "ip": "45.94.21.125",
+      "port": 10808,
+      "scheme": "http",
+      "cc": "RU",
+      "city": "Tolyatti",
+      "latency": 346,
+      "uptime": 32.839506172839506,
+      "verified": true
+    },
+    {
+      "ip": "101.36.104.46",
+      "port": 10808,
+      "scheme": "socks5",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 352,
+      "uptime": 92.7714678398792,
+      "verified": true
+    },
+    {
+      "ip": "123.58.219.171",
+      "port": 10808,
+      "scheme": "socks5",
+      "cc": "HK",
+      "city": "Hong Kong",
+      "latency": 355,
+      "uptime": 90.03226634866472,
+      "verified": true
+    },
+    {
+      "ip": "223.254.131.51",
+      "port": 10802,
+      "scheme": "socks5",
+      "cc": "HK",
+      "city": "Tsuen Wan",
+      "latency": 360,
+      "uptime": 56.87267204281633,
+      "verified": true
+    },
+    {
+      "ip": "20.98.234.24",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "US",
+      "city": "Boydton",
+      "latency": 365,
+      "uptime": 97.88379077478604,
+      "verified": true
+    },
+    {
+      "ip": "188.127.227.240",
+      "port": 3129,
+      "scheme": "http",
+      "cc": "RU",
+      "city": "Moscow",
+      "latency": 373,
+      "uptime": 91.16500649631875,
+      "verified": true
+    },
+    {
+      "ip": "47.238.185.110",
+      "port": 9999,
+      "scheme": "socks5",
+      "cc": "HK",
+      "city": "Hong Kong",
+      "latency": 380,
+      "uptime": 80.43165467625899,
+      "verified": true
+    },
+    {
+      "ip": "65.21.252.66",
+      "port": 10805,
+      "scheme": "socks5",
+      "cc": "FI",
+      "city": "Helsinki",
+      "latency": 401,
+      "uptime": 84.26090913999646,
+      "verified": true
+    },
+    {
+      "ip": "220.128.223.136",
+      "port": 8083,
+      "scheme": "http",
+      "cc": "TW",
+      "city": "Taipei",
+      "latency": 404,
+      "uptime": 13.088958330347031,
+      "verified": true
+    },
+    {
+      "ip": "203.86.122.227",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "HK",
+      "city": "Hong Kong",
+      "latency": 418,
+      "uptime": 98.97227816609406,
+      "verified": true
+    },
+    {
+      "ip": "58.186.234.187",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "VN",
+      "city": "Hanoi",
+      "latency": 423,
+      "uptime": 45.600735125201005,
+      "verified": true
+    },
+    {
+      "ip": "47.243.92.199",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "HK",
+      "city": "Hong Kong",
+      "latency": 429,
+      "uptime": 88.81975171356885,
+      "verified": true
+    },
+    {
+      "ip": "49.87.0.106",
+      "port": 8989,
+      "scheme": "socks5",
+      "cc": "CN",
+      "city": "Nanjing",
+      "latency": 448,
+      "uptime": 6.609385327164574,
+      "verified": true
+    },
+    {
+      "ip": "20.235.56.94",
+      "port": 8080,
+      "scheme": "https",
+      "cc": "IN",
+      "city": "Chennai",
+      "latency": 467,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "218.95.39.104",
+      "port": 59999,
+      "scheme": "socks5",
+      "cc": "CN",
+      "city": "Nanchangshi",
+      "latency": 470,
+      "uptime": 94.30523917995444,
+      "verified": true
+    },
+    {
+      "ip": "82.180.146.251",
+      "port": 10800,
+      "scheme": "socks5",
+      "cc": "IN",
+      "city": "Mumbai",
+      "latency": 471,
+      "uptime": 98.65307802542915,
+      "verified": true
+    },
+    {
+      "ip": "20.235.56.94",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "IN",
+      "city": "Chennai",
+      "latency": 471,
+      "uptime": 97.9470802919708,
+      "verified": true
+    },
+    {
+      "ip": "45.195.91.59",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "IN",
+      "city": "Noida",
+      "latency": 474,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "117.20.17.210",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "PK",
+      "city": "Karachi",
+      "latency": 483,
+      "uptime": 98.18181818181819,
+      "verified": true
+    },
+    {
+      "ip": "54.37.231.212",
+      "port": 42313,
+      "scheme": "http",
+      "cc": "FR",
+      "city": "Roubaix",
+      "latency": 505,
+      "uptime": 71.3184476342371,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8085,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 517,
+      "uptime": 88.00432369366973,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8081,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 521,
+      "uptime": 87.5943408747047,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8082,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 523,
+      "uptime": 87.8295372833046,
+      "verified": true
+    },
+    {
+      "ip": "66.42.224.229",
+      "port": 41679,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Cincinnati",
+      "latency": 529,
+      "uptime": 99.5636592551143,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8083,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 533,
+      "uptime": 87.86217091974868,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8089,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 538,
+      "uptime": 87.85096116361872,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8086,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 542,
+      "uptime": 87.76867739482356,
+      "verified": true
+    },
+    {
+      "ip": "102.244.78.61",
+      "port": 8084,
+      "scheme": "http",
+      "cc": "CM",
+      "city": "Garoua",
+      "latency": 565,
+      "uptime": 87.78860503906593,
+      "verified": true
+    },
+    {
+      "ip": "173.212.207.102",
+      "port": 1214,
+      "scheme": "http",
+      "cc": "FR",
+      "city": "Lauterbourg",
+      "latency": 602,
+      "uptime": 90.30379686418634,
+      "verified": true
+    },
+    {
+      "ip": "157.90.113.23",
+      "port": 9052,
+      "scheme": "socks5",
+      "cc": "DE",
+      "city": "Nuremberg",
+      "latency": 680,
+      "uptime": 59.36212386781804,
+      "verified": true
+    },
+    {
+      "ip": "5.255.117.250",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "NL",
+      "city": "Dronten",
+      "latency": 724,
+      "uptime": 82.53407562704439,
+      "verified": true
+    },
+    {
+      "ip": "37.187.109.70",
+      "port": 10111,
+      "scheme": "http",
+      "cc": "FR",
+      "city": "Roubaix",
+      "latency": 729,
+      "uptime": 46.69420248322192,
+      "verified": true
+    },
+    {
+      "ip": "45.77.108.57",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Piscataway",
+      "latency": 775,
+      "uptime": 58.91549295774647,
+      "verified": true
+    },
+    {
+      "ip": "182.52.113.71",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "TH",
+      "city": "Bangkok",
+      "latency": 798,
+      "uptime": 20.738279144961382,
+      "verified": true
+    },
+    {
+      "ip": "187.245.214.245",
+      "port": 999,
+      "scheme": "http",
+      "cc": "MX",
+      "city": "Las Margaritas",
+      "latency": 848,
+      "uptime": 73.23311206559937,
+      "verified": true
+    },
+    {
+      "ip": "1.10.248.240",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "TH",
+      "city": "Bangkok",
+      "latency": 858,
+      "uptime": 17.928809115659977,
+      "verified": true
+    },
+    {
+      "ip": "154.12.22.81",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "US",
+      "city": "Pasadena",
+      "latency": 920,
+      "uptime": 63.39930882814955,
+      "verified": true
+    },
+    {
+      "ip": "172.80.117.44",
+      "port": 20191,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1097,
+      "uptime": 11.11111111111111,
+      "verified": true
+    },
+    {
+      "ip": "104.222.245.104",
+      "port": 20097,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1119,
+      "uptime": 25.39464653397392,
+      "verified": true
+    },
+    {
+      "ip": "144.168.118.5",
+      "port": 20990,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1123,
+      "uptime": 22.37623762376238,
+      "verified": true
+    },
+    {
+      "ip": "172.80.122.50",
+      "port": 20211,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1124,
+      "uptime": 25.608953258722845,
+      "verified": true
+    },
+    {
+      "ip": "184.182.240.211",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Phoenix",
+      "latency": 1196,
+      "uptime": 99.589540022917,
+      "verified": true
+    },
+    {
+      "ip": "184.182.240.12",
+      "port": 4145,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Phoenix",
+      "latency": 1197,
+      "uptime": 99.38952347488745,
+      "verified": true
+    },
+    {
+      "ip": "209.97.204.2",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "CA",
+      "city": "Kelowna",
+      "latency": 1198,
+      "uptime": 96.66666666666667,
+      "verified": true
+    },
+    {
+      "ip": "202.73.27.154",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "ID",
+      "city": "Cicurug",
+      "latency": 1241,
+      "uptime": 29.70409808790027,
+      "verified": true
+    },
+    {
+      "ip": "181.205.207.66",
+      "port": 1080,
+      "scheme": "socks4",
+      "cc": "CO",
+      "city": "Medellín",
+      "latency": 1258,
+      "uptime": 99.83249581239531,
+      "verified": true
+    },
+    {
+      "ip": "178.158.196.154",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "UA",
+      "city": "Petropavlivska Borshchahivka",
+      "latency": 1297,
+      "uptime": 46.683064997018484,
+      "verified": true
+    },
+    {
+      "ip": "103.231.105.158",
+      "port": 4145,
+      "scheme": "socks4",
+      "cc": "PS",
+      "city": "Ramallah",
+      "latency": 1341,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "94.247.241.70",
+      "port": 51006,
+      "scheme": "socks4",
+      "cc": "RU",
+      "city": "St Petersburg",
+      "latency": 1343,
+      "uptime": 99.75369458128078,
+      "verified": true
+    },
+    {
+      "ip": "178.234.14.86",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "RU",
+      "city": "Yelets",
+      "latency": 1364,
+      "uptime": 25.60201019054931,
+      "verified": true
+    },
+    {
+      "ip": "34.96.238.40",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "HK",
+      "city": "Hong Kong",
+      "latency": 1387,
+      "uptime": 24.236145501434272,
+      "verified": true
+    },
+    {
+      "ip": "95.3.92.2",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "TR",
+      "city": "Başakşehir",
+      "latency": 1406,
+      "uptime": 94.78260869565217,
+      "verified": true
+    },
+    {
+      "ip": "103.252.171.251",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "IN",
+      "city": "Nagpur",
+      "latency": 1466,
+      "uptime": 87.5,
+      "verified": true
+    },
+    {
+      "ip": "200.121.48.195",
+      "port": 999,
+      "scheme": "http",
+      "cc": "PE",
+      "city": "Pocollay",
+      "latency": 1474,
+      "uptime": 98.49325931800159,
+      "verified": true
+    },
+    {
+      "ip": "43.231.22.146",
+      "port": 1080,
+      "scheme": "socks4",
+      "cc": "BD",
+      "city": "Dhaka",
+      "latency": 1504,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "36.73.0.149",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "ID",
+      "city": "Jakarta",
+      "latency": 1521,
+      "uptime": 100,
+      "verified": true
+    },
+    {
+      "ip": "119.148.7.10",
+      "port": 22122,
+      "scheme": "socks5",
+      "cc": "BD",
+      "city": "Dhaka",
+      "latency": 1535,
+      "uptime": 53.0513971461533,
+      "verified": true
+    },
+    {
+      "ip": "27.49.232.48",
+      "port": 8095,
+      "scheme": "http",
+      "cc": "PH",
+      "city": "Paranaque City",
+      "latency": 1595,
+      "uptime": 26.655583264062066,
+      "verified": true
+    },
+    {
+      "ip": "129.203.131.251",
+      "port": 3128,
+      "scheme": "http",
+      "cc": "JP",
+      "city": "Tokyo",
+      "latency": 1695,
+      "uptime": 10.899520049543272,
+      "verified": true
+    },
+    {
+      "ip": "45.179.200.37",
+      "port": 999,
+      "scheme": "http",
+      "cc": "CO",
+      "city": "Bogotá",
+      "latency": 1703,
+      "uptime": 68.99543886972967,
+      "verified": true
+    },
+    {
+      "ip": "154.23.242.244",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1743,
+      "uptime": 72.84080345956431,
+      "verified": true
+    },
+    {
+      "ip": "175.27.252.26",
+      "port": 1080,
+      "scheme": "socks5",
+      "cc": "CN",
+      "city": "Nanjing",
+      "latency": 1811,
+      "uptime": 13.225247408815047,
+      "verified": true
+    },
+    {
+      "ip": "165.154.162.73",
+      "port": 8888,
+      "scheme": "http",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 1958,
+      "uptime": 89.207481662101,
+      "verified": true
+    },
+    {
+      "ip": "185.135.81.149",
+      "port": 9060,
+      "scheme": "socks5",
+      "cc": "RU",
+      "city": "Novosibirsk",
+      "latency": 2114,
+      "uptime": 28.28420838119234,
+      "verified": true
+    },
+    {
+      "ip": "104.222.242.132",
+      "port": 20147,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 2121,
+      "uptime": 47.78923032463154,
+      "verified": true
+    },
+    {
+      "ip": "104.222.242.137",
+      "port": 20127,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 2142,
+      "uptime": 25,
+      "verified": true
+    },
+    {
+      "ip": "69.87.200.101",
+      "port": 20193,
+      "scheme": "socks5",
+      "cc": "US",
+      "city": "Los Angeles",
+      "latency": 2194,
+      "uptime": 33.45765989777594,
+      "verified": true
+    },
+    {
+      "ip": "103.235.181.245",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "ID",
+      "city": "Sindangsari",
+      "latency": 2200,
+      "uptime": 21.701538008893024,
+      "verified": true
+    },
+    {
+      "ip": "185.194.190.28",
+      "port": 8080,
+      "scheme": "http",
+      "cc": "DE",
+      "city": "Frankfurt am Main",
+      "latency": 2241,
+      "uptime": 43.69582348305753,
+      "verified": true
+    },
+    {
+      "ip": "110.74.195.34",
+      "port": 25,
+      "scheme": "http",
+      "cc": "KH",
+      "city": "Phnom Penh",
+      "latency": 2390,
+      "uptime": 25.82082315594954,
+      "verified": true
+    }
+  ]
+}
